@@ -1,5 +1,5 @@
 #!/bin/bash
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: MIT
 # Every integration suite, plus the harness self-tests, on every GNOME version
 # in metadata.json. The real suites run with the strict version gate on (the
 # extension must load on its own shell-version list).

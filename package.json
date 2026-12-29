@@ -1,8 +1,8 @@
 {
-  "name": "boot-to-windows",
+  "name": "gnome-boot-to-windows",
   "private": true,
   "description": "Dev tooling only; the extension itself has no npm dependencies.",
-  "license": "GPL-2.0-or-later",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "lint": "eslint .",

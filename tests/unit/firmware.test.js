@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: MIT
 //
 // The Gio layer against real files in a temp dir, plus a read-only smoke test
 // of this machine's actual firmware when there is one.

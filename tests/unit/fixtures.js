@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: MIT
 //
 // Builders for efivarfs file contents, so tests describe firmware in terms of
 // entries instead of hex dumps. The byte layout mirrors what real firmware

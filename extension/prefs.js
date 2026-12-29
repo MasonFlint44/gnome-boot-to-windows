@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: MIT
 //
 // Settings page: what the firmware will boot next, with a button to undo a
 // one-time boot.

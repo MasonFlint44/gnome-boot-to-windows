@@ -5,6 +5,11 @@ uploads on its own (1, 2, 3…), separately from these.
 
 ## [Unreleased]
 
+### Changed
+
+- The license is now MIT. Versions up to 2.0.0 were GPL-2.0-or-later.
+- The GitHub repo is now called `gnome-boot-to-windows`. Old links redirect.
+
 ## [2.0.0] - 2026-12-24
 
 ### Changed
@@ -69,9 +74,9 @@ First public release.
   admins at the computer can switch without a password.
 - Support for GNOME Shell 45–50.
 
-[Unreleased]: https://github.com/MasonFlint44/boot-to-windows/compare/v2.0.0...HEAD
-[2.0.0]: https://github.com/MasonFlint44/boot-to-windows/compare/v1.0.3...v2.0.0
-[1.0.3]: https://github.com/MasonFlint44/boot-to-windows/compare/v1.0.2...v1.0.3
-[1.0.2]: https://github.com/MasonFlint44/boot-to-windows/compare/v1.0.1...v1.0.2
-[1.0.1]: https://github.com/MasonFlint44/boot-to-windows/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/MasonFlint44/boot-to-windows/releases/tag/v1.0.0
+[Unreleased]: https://github.com/MasonFlint44/gnome-boot-to-windows/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/MasonFlint44/gnome-boot-to-windows/compare/v1.0.3...v2.0.0
+[1.0.3]: https://github.com/MasonFlint44/gnome-boot-to-windows/compare/v1.0.2...v1.0.3
+[1.0.2]: https://github.com/MasonFlint44/gnome-boot-to-windows/compare/v1.0.1...v1.0.2
+[1.0.1]: https://github.com/MasonFlint44/gnome-boot-to-windows/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/MasonFlint44/gnome-boot-to-windows/releases/tag/v1.0.0

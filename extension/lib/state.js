@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: MIT
 //
 // Turns a firmware snapshot into the state the UI works from.
 // No GI imports.

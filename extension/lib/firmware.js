@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: MIT
 //
 // Reads the boot variables from efivarfs. They're world-readable, so no
 // privileges or subprocesses needed.

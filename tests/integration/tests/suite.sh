@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # shellcheck disable=SC2016  # eval '…' conditions expand later, on purpose
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: MIT
 #
 # Integration suite for the real extension, run inside a real headless GNOME
 # Shell. Sourced by session.sh after the shell is READY; set -e is on.

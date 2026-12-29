@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: MIT
 //
 // Builds the extension's real preferences page with GNOME's own prefs
 // framework (loaded from the Extensions app's gresource) and prints every

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: MIT
 //
 // Notifications with a button. GNOME 46 switched Notification to a params
 // object and added a shared system source; 45 only has the old constructor.

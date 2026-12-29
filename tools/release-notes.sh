@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: MIT
 # Prints the CHANGELOG.md section for a version. Fails unless metadata.json's
 # version-name matches and the changelog has a dated section for it.
 #

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: MIT
 //
 // Minimal test runner for GJS, so the unit tests need nothing but gjs.
 // Register with test(), then call run().

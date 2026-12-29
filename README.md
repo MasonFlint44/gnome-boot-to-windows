@@ -18,7 +18,7 @@ starts by default.
 
 From [extensions.gnome.org](https://extensions.gnome.org) once it's listed
 there, or download the zip from a
-[GitHub release](https://github.com/MasonFlint44/boot-to-windows/releases):
+[GitHub release](https://github.com/MasonFlint44/gnome-boot-to-windows/releases):
 
 ```sh
 gnome-extensions install boot-to-windows@masonflint.com.shell-extension.zip
@@ -94,4 +94,4 @@ The release workflow runs CI and attaches the tested zip to a GitHub release.
 
 ## License
 
-GPL-2.0-or-later
+MIT. See [LICENSE](LICENSE).
