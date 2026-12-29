@@ -12,8 +12,8 @@ jobs:
   lint-and-unit:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - run: npm ci
@@ -28,7 +28,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends gjs gnome-shell
       - run: npm test
       - run: ./tools/pack.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: extension-zip
           path: build/*.shell-extension.zip
@@ -42,7 +42,7 @@ jobs:
       matrix:
         gnome: [45, 46, 47, 48, 49, 50]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check the matrix matches metadata.json
         run: |
           python3 -c 'import json,sys; v=json.load(open("extension/metadata.json"))["shell-version"]; sys.exit(0 if "${{ matrix.gnome }}" in v else "not in shell-version")'
@@ -50,7 +50,7 @@ jobs:
         run: tests/integration/test-all.sh ${{ matrix.gnome }}
       - name: Upload logs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: gnome-${{ matrix.gnome }}-logs
           path: tests/integration/.work/
